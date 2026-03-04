@@ -1,0 +1,8 @@
+<svg width="28" height="20" viewBox="0 0 28 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="28" height="20" rx="2" fill="white"/>
+  <rect width="28" height="10" rx="0" fill="#CF4747"/>
+  <rect width="28" height="10" fill="#CF4747"/>
+  <rect y="10" width="28" height="10" fill="#FFFFFF"/>
+  <!-- rounded corners clip -->
+  <rect width="28" height="20" rx="2" fill="none" stroke="#DCE3ED" stroke-width="0.5"/>
+</svg>

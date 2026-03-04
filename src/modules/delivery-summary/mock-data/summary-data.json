@@ -1,0 +1,37 @@
+[
+    {
+      "no": 1,
+      "destination": "Toko 1",
+      "estimatedArrivedTime": "Tue, 10 Feb 2026 | 09:45",
+      "actualArrivedTime": "Tue, 10 Feb 2026 | 09:43",
+      "onTimeStatus": "On Time"
+    },
+    {
+      "no": 2,
+      "destination": "Toko 2",
+      "estimatedArrivedTime": "Tue, 10 Feb 2026 | 10:50",
+      "actualArrivedTime": "Tue, 10 Feb 2026 | 10:45",
+      "onTimeStatus": "On Time"
+    },
+    {
+      "no": 3,
+      "destination": "Toko 3",
+      "estimatedArrivedTime": "Tue, 10 Feb 2026 | 11:42",
+      "actualArrivedTime": "Tue, 10 Feb 2026 | 11:44",
+      "onTimeStatus": "Late"
+    },
+    {
+      "no": 4,
+      "destination": "Toko 4",
+      "estimatedArrivedTime": "Tue, 10 Feb 2026 | 12:30",
+      "actualArrivedTime": "Tue, 10 Feb 2026 | 12:36",
+      "onTimeStatus": "Late"
+    },
+    {
+      "no": 5,
+      "destination": "Toko 5",
+      "estimatedArrivedTime": "Tue, 10 Feb 2026 | 13:50",
+      "actualArrivedTime": "Tue, 10 Feb 2026 | 14:02",
+      "onTimeStatus": "Late"
+    }
+  ]

@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "orderId": "DO/2025120084-BLOG",
+        "createdDate": "23 December",
+        "createdTime": "14:41",
+        "assignedVehicle": "B 9244 VER",
+        "driver": "Bagus Waluyo",
+        "status": "Pending"
+    },
+    {
+        "id": "2",
+        "orderId": "DO/2025120083-BLOG",
+        "createdDate": "23 December",
+        "createdTime": "13:22",
+        "assignedVehicle": "B 9008 GHF",
+        "driver": "Gilang Miharja",
+        "status": "On Process"
+    },
+    {
+        "id": "3",
+        "orderId": "DO/2025120082-BLOG",
+        "createdDate": "22 December",
+        "createdTime": "13:35",
+        "assignedVehicle": "B 9567 FTR",
+        "driver": "Faizhal Sucipto",
+        "status": "Completed"
+    },
+    {
+        "id": "4",
+        "orderId": "DO/2025120081-BLOG",
+        "createdDate": "22 December",
+        "createdTime": "12:28",
+        "assignedVehicle": "B 9127 VLK",
+        "driver": "Alta Widodo",
+        "status": "Completed"
+    },
+    {
+        "id": "5",
+        "orderId": "DO/2025120080-BLOG",
+        "createdDate": "22 December",
+        "createdTime": "10:16",
+        "assignedVehicle": "B 9809 SFD",
+        "driver": "Dhimaz Suharjo",
+        "status": "Pending"
+    },
+    {
+        "id": "6",
+        "orderId": "DO/2025120079-BLOG",
+        "createdDate": "21 December",
+        "createdTime": "16:53",
+        "assignedVehicle": "B 9913 UTG",
+        "driver": "Agung Hermawan",
+        "status": "Completed"
+    },
+    {
+        "id": "7",
+        "orderId": "DO/2025120078-BLOG",
+        "createdDate": "21 December",
+        "createdTime": "11:05",
+        "assignedVehicle": "B 8821 PKS",
+        "driver": "Rudi Santoso",
+        "status": "On Process"
+    },
+    {
+        "id": "8",
+        "orderId": "DO/2025120077-BLOG",
+        "createdDate": "20 December",
+        "createdTime": "09:30",
+        "assignedVehicle": "B 7754 MNK",
+        "driver": "Siti Rahayu",
+        "status": "Completed"
+    }
+]

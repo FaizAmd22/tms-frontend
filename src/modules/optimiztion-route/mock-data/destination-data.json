@@ -1,0 +1,19 @@
+[
+    {
+      "id": 0,
+      "name": "DC Jakarta Pusat",
+      "type": "start",
+      "position": [-6.1953, 106.8272]
+    },
+    { "id": 1, "name": "Toko 1", "type": "destination", "position": [-6.2088, 106.8172] },
+    { "id": 2, "name": "Toko 2", "type": "destination", "position": [-6.1754, 106.8372] },
+    { "id": 3, "name": "Toko 3", "type": "destination", "position": [-6.1554, 106.8172] },
+    { "id": 4, "name": "Toko 4", "type": "destination", "position": [-6.1854, 106.8472] },
+    { "id": 5, "name": "Toko 5", "type": "destination", "position": [-6.2254, 106.8472] },
+    {
+      "id": 6,
+      "name": "DC Jakarta Pusat",
+      "type": "stop",
+      "position": [-6.1953, 106.8272]
+    }
+]
