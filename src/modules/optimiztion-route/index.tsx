@@ -232,7 +232,7 @@ const OptimizationRoute = () => {
         </div>
 
         <div
-          className="absolute bottom-0 right-0 top-5 z-1000 flex w-[25%] h-[75vh] flex-col bg-background shadow-xl rounded-xl"
+          className="absolute bottom-0 right-3 top-3 z-1000 flex w-[25%] h-[72vh] flex-col bg-background shadow-xl rounded-xl"
           style={{ borderLeft: "1px solid var(--color-border)" }}
         >
           <div className="px-5 pb-4 pt-6">
